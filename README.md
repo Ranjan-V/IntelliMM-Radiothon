@@ -448,34 +448,6 @@ reward = trade_pnl
 
 ---
 
-## 🎯 Roadmap
-
-### ✅ Phase 1: Core System (Completed)
-- [x] OFI feature engineering
-- [x] RL agent training (PPO/SAC)
-- [x] Binance testnet deployment
-- [x] Comprehensive backtesting
-
-### 🔄 Phase 2: Enhancement (Q1 2025)
-- [ ] Multi-asset support (ETH, SOL, BNB)
-- [ ] Transformer-based agents
-- [ ] Advanced risk management
-- [ ] Real-time monitoring dashboard
-
-### 🎯 Phase 3: Production (Q2 2025)
-- [ ] Mainnet deployment
-- [ ] Multi-exchange routing
-- [ ] Automated retraining
-- [ ] Portfolio optimization
-
-### 🚀 Phase 4: Research (Q3-Q4 2025)
-- [ ] Options market making
-- [ ] DEX integration
-- [ ] Federated learning
-- [ ] Academic publication
-
----
-
 ## 🤝 Contributing
 
 We welcome contributions! Areas of interest:
